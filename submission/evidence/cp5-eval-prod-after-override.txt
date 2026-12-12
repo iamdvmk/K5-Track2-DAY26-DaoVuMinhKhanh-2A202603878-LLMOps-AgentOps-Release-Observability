@@ -1,0 +1,3 @@
+﻿v3-hotfix.yaml [sha256:a3914b046184b77c] dataset ds-b33356af54
+  n=20 (chấm 20, coverage 100.0%) | score 95.0% [cat 95.0%, pri 95.0%, esc 95.0%] | json_valid 95.0% | tool_err 0.0% | p95 1980 ms | cost/item $0.001509
+  report: C:\Users\buith\Desktop\Vin\K5-Track2-DAY26-DaoVuMinhKhanh-2A202603878-LLMOps-AgentOps-Release-Observability\submission\reports\eval-v3-hotfix-a3914b04.json

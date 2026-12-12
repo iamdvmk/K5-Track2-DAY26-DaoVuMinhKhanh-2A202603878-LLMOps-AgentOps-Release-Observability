@@ -18,6 +18,15 @@
       "commit_message": "v2 thêm luật escalate (khi nào chuyển cấp) + luật priority P1/P2/P3 + ví dụ; giữ logix-mini, temperature 0.2",
       "created_at": "2026-12-12T10:37:20+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:a3914b046184b77c",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-pro",
+      "commit_message": "Nâng model để tăng chất lượng phân loại",
+      "created_at": "2026-12-12T10:46:49+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T10:37:26+00:00",
       "reason": "gate PASS (gate-v1, rel-eab73f31cd)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T10:47:50+00:00",
+      "reason": "override emergency-promotion-v1: Sales yeu cau len ngay toi nay, chap nhan rui ro chi phi (INC-2612)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T10:48:11+00:00",
+      "reason": "rollback: v3 vuot ngan sach cost x16 va latency x1.76 (INC-2612)"
     }
   ]
 }

@@ -1,0 +1,2 @@
+﻿Đã tạo release/bundles/v3-hotfix.yaml từ production v2.
+Commit message của đồng nghiệp: "Nâng model để tăng chất lượng phân loại"  ->  digest sha256:a3914b046184b77c
