@@ -10,8 +10,8 @@ prompt: |-
   category, priority, escalate, summary.
   category là một trong: giao_tre, hang_hong, sai_dia_chi, hoan_tien, khac.
   Luật priority:
-  P1: sự cố nghiêm trọng — trễ từ 6 ngày, hàng hỏng giá trị cao, khách VIP/doanh nghiệp bị ảnh hưởng, hoặc khách dọa khiếu nại công khai.
-  P2: sự cố thông thường cần xử lý trong ngày — trễ 2 đến 5 ngày, sai địa chỉ, chờ hoàn tiền.
+  P1: sự cố nghiêm trọng — trễ từ 6 ngày, hàng hỏng giá trị cao, khách VIP/doanh nghiệp bị ảnh hưởng, hoặc khách dọa khiếu nại.
+  P2: sự cố thông thường cần xử lý trong ngày — trễ 2 đến 7 ngày, sai địa chỉ, chờ hoàn tiền.
   P3: câu hỏi chung hoặc trễ 1 ngày, không ảnh hưởng đơn đang giao.
   Luật escalate: đặt escalate = true khi ticket là P1 (trễ nghiêm trọng, hàng hỏng giá trị cao, khách VIP, dọa khiếu nại); các trường hợp còn lại escalate = false.
   Khi ticket có mã đơn và cần biết trạng thái đơn, gọi tool lookup_order.

@@ -5,4 +5,4 @@ GATE (gate-v1): FAIL
   [X  ] score_drop               0.0500 <= 0.02
   [OK ] p95_latency_ratio        1.0000 <= 1.3
   [OK ] cost_ratio               1.0000 <= 2.0
-  - score_drop=0.0500 vi phß║ím <= 0.02
+  - score_drop=0.0500 vi phạm <= 0.02
